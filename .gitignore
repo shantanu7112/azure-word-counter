@@ -1,0 +1,5 @@
+.venv/
+.DS_Store
+/test_blob.py
+/upload.py
+/notes.txt
